@@ -1,0 +1,24 @@
+; CORTANA-002B 全屏 3D 全息场景原型
+; 仅视觉层：无 AI、无语音、无数据库、无电脑控制模块。
+
+config_version=5
+
+[application]
+
+config/name="CORTANA Hologram Prototype"
+config/description="CORTANA 第一版全屏 3D 全息视觉原型（占位模型，无 AI/语音接入）"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7")
+
+[display]
+
+window/size/viewport_width=2560
+window/size/viewport_height=1440
+window/size/mode=3
+window/vsync/vsync_mode=1
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=1
+environment/defaults/default_clear_color=Color(0.008, 0.012, 0.022, 1)

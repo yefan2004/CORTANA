@@ -1,0 +1,28 @@
+# 引擎与工具链（本地发行版，不入库）
+engine/
+blender*/
+godot*/
+
+# Python 虚拟环境与缓存
+voice_test/.venv/
+**/__pycache__/
+*.pyc
+
+# Godot 导入缓存
+**/.godot/
+
+# 测试工程里的模型副本（与 prototype/assets/models 重复，按需自行拷贝）
+tests/*/models/
+tests/*/*.import
+
+# 原始素材包与检查产物（体积大，且为第三方 CC BY-NC 资源，单独管理）
+/assets/
+/prototype/.backup_pre_005a/
+
+# 语音测试产生的音频
+voice_test/*.wav
+voice_test/*.mp3
+
+# 运行日志与临时产物
+*.log
+*.tmp

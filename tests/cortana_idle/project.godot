@@ -1,0 +1,20 @@
+; CORTANA-004B Idle 验证工程（独立，不影响 prototype/ 与 004A 测试工程）
+
+config_version=5
+
+[application]
+
+config/name="CORTANA Cortana Idle Check"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=0
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+environment/defaults/default_clear_color=Color(0.02, 0.025, 0.035, 1)
