@@ -2,6 +2,18 @@
 
 Ubuntu 上的全屏 3D 全息 AI 助手原型（Godot 4.7.2 + Python 语音链路）。
 
+## 截图
+
+**3D 原型**：Halo 4 Cortana 模型（原始材质）· Idle 循环 · 全息光柱与地板网格
+
+![3D 原型](docs/images/prototype.jpg)
+
+**语音交互**：按 `F2` → 录音识别 → 字幕显示 → DeepSeek 回覆 → 台湾中文女声播报
+
+| LISTENING | SPEAKING | IDLE（含双向字幕） |
+|---|---|---|
+| ![listening](docs/images/ui_listening.jpg) | ![speaking](docs/images/ui_speaking.jpg) | ![idle](docs/images/ui_idle.jpg) |
+
 ## 目录
 
 | 路径 | 说明 |
